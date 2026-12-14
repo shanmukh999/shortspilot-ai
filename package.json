@@ -1,0 +1,12 @@
+{
+  "name": "shortspilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted YouTube Shorts content workspace",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
